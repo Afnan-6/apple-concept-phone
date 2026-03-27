@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iPhone Aether — Engineered from Within</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-brand">iPhone Aether</span>
+      <div class="loader-track">
+        <div id="loader-bar"></div>
+      </div>
+      <span id="loader-percent">0%</span>
+    </div>
+  </div>
+
+  <!-- FIXED HEADER -->
+  <header class="site-header">
+    <nav>
+      <a href="#" class="nav-logo">
+        <svg class="apple-icon" viewBox="0 0 17 21" width="14" height="17" fill="currentColor">
+          <path d="M15.57 10.95c-.03-2.87 2.34-4.24 2.45-4.31-1.33-1.95-3.41-2.22-4.15-2.25-1.76-.18-3.45 1.04-4.35 1.04-.9 0-2.28-1.02-3.75-.99-1.93.03-3.71 1.12-4.7 2.85-2.01 3.49-.51 8.65 1.44 11.48.96 1.38 2.1 2.94 3.6 2.88 1.44-.06 1.99-.93 3.73-.93s2.24.93 3.76.9c1.56-.03 2.54-1.41 3.49-2.8 1.1-1.6 1.55-3.15 1.58-3.23-.03-.01-3.02-1.16-3.06-4.6zM12.73 2.75C13.54 1.78 14.08.47 13.94-.88c-1.1.05-2.44.74-3.23 1.66-.71.82-1.33 2.13-1.16 3.39 1.23.1 2.48-.63 3.18-1.42z"/>
+        </svg>
+      </a>
+      <div class="nav-links">
+        <a href="#" class="nav-link">Overview</a>
+        <a href="#" class="nav-link">Design</a>
+        <a href="#" class="nav-link">Specs</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-standalone">
+    <span class="section-label hero-label">Introducing</span>
+    <h1 class="hero-heading">
+      <span class="hero-word">iPhone</span>
+      <span class="hero-word">Aether</span>
+    </h1>
+    <p class="hero-tagline">Engineered from within.</p>
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll to explore</span>
+      <svg class="scroll-arrow" width="16" height="24" viewBox="0 0 16 24" fill="none">
+        <path d="M8 0v20m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- CANVAS -->
+  <div class="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- DARK OVERLAY -->
+  <div id="dark-overlay"></div>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap" data-scroll-speed="-25">
+    <span class="marquee-text">PRECISION ENGINEERING&nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;PRECISION ENGINEERING&nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;PRECISION ENGINEERING&nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;PRECISION ENGINEERING</span>
+  </div>
+
+  <!-- SCROLL CONTAINER -->
+  <div id="scroll-container">
+
+    <!-- Section 1: Design -->
+    <section class="scroll-section section-content align-left"
+             data-enter="4" data-leave="20" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">001 / Design</span>
+        <h2 class="section-heading">Forged from a single piece of titanium.</h2>
+        <p class="section-body">Every curve, every edge, every surface — precision-machined from Grade 5 titanium. No seams. No compromises. Just the purest expression of what a phone can be.</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Display -->
+    <section class="scroll-section section-content align-right"
+             data-enter="20" data-leave="36" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">002 / Display</span>
+        <h2 class="section-heading">A canvas for everything.</h2>
+        <p class="section-body">The 6.7-inch ProMotion XDR display stretches edge to edge with virtually no bezel. 120Hz adaptive refresh responds to every touch, every scroll, every moment.</p>
+      </div>
+    </section>
+
+    <!-- Section 3: Camera -->
+    <section class="scroll-section section-content align-left"
+             data-enter="36" data-leave="52" data-animation="clip-reveal">
+      <div class="section-inner">
+        <span class="section-label">003 / Camera</span>
+        <h2 class="section-heading">Computational photography, reimagined.</h2>
+        <p class="section-body">The 200MP Fusion camera system captures light in ways never before possible. Neural Engine processing transforms every shot into something extraordinary.</p>
+      </div>
+    </section>
+
+    <!-- Section 4: Stats -->
+    <section class="scroll-section section-stats"
+             data-enter="52" data-leave="70" data-animation="stagger-up">
+      <div class="section-inner">
+        <span class="section-label stats-label">004 / Performance</span>
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-value">
+              <span class="stat-number" data-value="3" data-decimals="0">0</span>
+              <span class="stat-suffix">nm</span>
+            </div>
+            <span class="stat-label">Chip process</span>
+          </div>
+          <div class="stat">
+            <div class="stat-value">
+              <span class="stat-number" data-value="48" data-decimals="0">0</span>
+              <span class="stat-suffix">hrs</span>
+            </div>
+            <span class="stat-label">Battery life</span>
+          </div>
+          <div class="stat">
+            <div class="stat-value">
+              <span class="stat-number" data-value="200" data-decimals="0">0</span>
+              <span class="stat-suffix">MP</span>
+            </div>
+            <span class="stat-label">Camera resolution</span>
+          </div>
+          <div class="stat">
+            <div class="stat-value">
+              <span class="stat-number" data-value="2" data-decimals="0">0</span>
+              <span class="stat-suffix">TB</span>
+            </div>
+            <span class="stat-label">Storage</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Intelligence -->
+    <section class="scroll-section section-content align-right"
+             data-enter="70" data-leave="86" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">005 / Intelligence</span>
+        <h2 class="section-heading">Your phone learns you.</h2>
+        <p class="section-body">On-device machine learning adapts to how you work, play, and create. Siri understands context, anticipates needs, and acts before you ask.</p>
+      </div>
+    </section>
+
+    <!-- Section 6: CTA -->
+    <section class="scroll-section section-content align-left"
+             data-enter="84" data-leave="100" data-animation="scale-up" data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">006 / Experience</span>
+        <h2 class="section-heading">Experience Aether.</h2>
+        <p class="section-body">The most advanced iPhone ever made.</p>
+        <a href="#" class="cta-button">Pre-order now</a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- FULL-SCREEN BLACK GLASS CTA -->
+  <section class="cta-finale" id="cta-finale">
+    <div class="cta-finale-inner">
+      <span class="cta-finale-label">iPhone Aether</span>
+      <h2 class="cta-finale-heading">The future is here.</h2>
+      <p class="cta-finale-body">Starting at $1,199. Trade-in values available.</p>
+      <div class="cta-finale-actions">
+        <a href="#" class="cta-finale-btn cta-finale-primary">Pre-order now</a>
+        <a href="#" class="cta-finale-btn cta-finale-secondary">Learn more</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
